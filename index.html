@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-gravity Student Assignment Portal</title>
+    <style>
+        :root {
+            --primary: #2d2d7b;
+            --accent: #ff6f61;
+            --background: #f4f6fb;
+            --nav-bg: #fff;
+            --nav-shadow: rgba(44, 62, 80, 0.08);
+            --hero-bg: linear-gradient(135deg, #2d2d7b 60%, #ff6f61 100%);
+            --text: #222;
+        }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--nav-bg);
+            box-shadow: 0 2px 8px var(--nav-shadow);
+            padding: 0.75rem 2rem;
+        }
+        .navbar .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            letter-spacing: 2px;
+        }
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar ul li {
+            display: inline;
+        }
+        .navbar ul li a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+        .navbar ul li a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 60vh;
+            background: var(--hero-bg);
+            color: #fff;
+            border-radius: 0 0 32px 32px;
+            box-shadow: 0 8px 32px rgba(44, 62, 80, 0.12);
+            margin-bottom: 2rem;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            text-align: center;
+        }
+        .hero .cta {
+            background: #fff;
+            color: var(--primary);
+            border: none;
+            padding: 0.9rem 2.2rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 24px;
+            box-shadow: 0 2px 8px var(--nav-shadow);
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+        .hero .cta:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+            .section {
+                background: #fff;
+                box-shadow: 0 4px 24px var(--nav-shadow);
+                border-radius: 24px;
+                max-width: 480px;
+                margin: 2rem auto;
+                padding: 2.5rem 2rem;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .section h2 {
+                color: var(--primary);
+                font-size: 2rem;
+                margin-bottom: 1.2rem;
+                font-weight: 700;
+            }
+            .form-group {
+                width: 100%;
+                margin-bottom: 1.2rem;
+            }
+            .form-group label {
+                display: block;
+                margin-bottom: 0.4rem;
+                font-weight: 500;
+                color: var(--primary);
+            }
+            .form-group input,
+            .form-group select {
+                width: 100%;
+                padding: 0.7rem;
+                border-radius: 8px;
+                border: 1px solid #d1d5db;
+                font-size: 1rem;
+                margin-bottom: 0.2rem;
+                background: var(--background);
+            }
+            .form-group input[type="file"] {
+                padding: 0.3rem;
+            }
+            .form-action {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+            }
+            .form-action button {
+                background: var(--primary);
+                color: #fff;
+                border: none;
+                padding: 0.8rem 2rem;
+                font-size: 1rem;
+                font-weight: 600;
+                border-radius: 16px;
+                box-shadow: 0 2px 8px var(--nav-shadow);
+                cursor: pointer;
+                transition: background 0.2s, color 0.2s;
+            }
+            .form-action button:hover {
+                background: var(--accent);
+            }
+            .upload-note {
+                font-size: 0.95rem;
+                color: #888;
+                margin-bottom: 1rem;
+            }
+            @media (max-width: 700px) {
+                .section {
+                    max-width: 98vw;
+                    padding: 1.2rem 0.5rem;
+                }
+                .section h2 {
+                    font-size: 1.3rem;
+                }
+            }
+        @media (max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1rem;
+            }
+            .navbar ul {
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Anti-gravity</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#login">Student Login</a></li>
+            <li><a href="#upload">Upload</a></li>
+        </ul>
+    </nav>
+    <section class="hero" id="home">
+        <h1>Welcome to the Student Assignment Portal</h1>
+        <p>
+            Experience a seamless and modern platform for submitting, managing, and tracking your assignments. Join Anti-gravity and elevate your academic journey with ease and professionalism.
+        </p>
+        <button class="cta" onclick="location.href='#login'">Get Started</button>
+    </section>
+    <!-- Future sections for login and upload can be added here -->
+    <section class="section" id="login">
+        <h2>Student Login</h2>
+        <form>
+            <div class="form-group">
+                <label for="student-id">Student ID</label>
+                <input type="text" id="student-id" name="student-id" placeholder="Enter your Student ID" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+            <div class="form-action">
+                <button type="submit">Login</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="section" id="upload">
+        <h2>Assignment Upload</h2>
+        <div class="upload-note">Accepted file types: PDF, MP4, AVI, MOV</div>
+        <form>
+            <div class="form-group">
+                <label for="assignment-title">Assignment Title</label>
+                <input type="text" id="assignment-title" name="assignment-title" placeholder="Enter assignment title" required>
+            </div>
+            <div class="form-group">
+                <label for="file">Upload File</label>
+                <input type="file" id="file" name="file" accept="application/pdf,video/mp4,video/avi,video/quicktime" required>
+            </div>
+            <div class="form-action">
+                <button type="submit">Upload Assignment</button>
+            </div>
+        </form>
+    </section>
+</body>
+</html>
